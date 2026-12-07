@@ -17,6 +17,10 @@
 首页采用 JoJo 风格漫画分镜，保留科学家切换、雷达图与两个独立课程入口。角色图与主视觉的来源记录见 `assets/jojo/SOURCES.md`，首页本地动效库的版本及许可来源见 `assets/vendor/SOURCES.md`。布局与交互回归可运行 `node tests/check-manga-home.cjs` 和 `node tests/check-scientist-home.cjs`（需要本机 Playwright 与 Chrome）。
 
 
+## 傅里叶课程更新（2026-12-07）
+
+完善 §1.3.2 卷积定律的双语讲义与独立实验，补充逐步计算、有限序列与连续积分的条件对照，并保留既有题目和学习进度。
+
 ## 傅里叶逐节维护（2026-10-27）
 
 当前九节实际显示的教学内容、图示说明、专属计算与控件配置由各自的 `fourier/fourier-course/section-*.js` 维护。其余八节用 `FourierSectionRuntime` 注册模型、说明、控件和讲义切图映射；1.3.1 的专属实验运行代码也在本节文件，原 `convolution-sample.js` 已移除。共用脚本继续处理绘图原语、界面、导航、进度和说明卡拖动缩放。

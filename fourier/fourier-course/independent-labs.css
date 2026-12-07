@@ -73,6 +73,12 @@
 .il-hidden { min-height: 270px; display: grid; place-content: center; padding: 30px; line-height: 2; background: repeating-linear-gradient(135deg, #f1e9d9 0, #f1e9d9 2px, #faf5eb 2px, #faf5eb 15px); text-align: center; }
 .il-flow { padding: 10px 15px; background: #eaf0ed; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .il-flow p { margin: 10px 0; }
+.law-worked .law-route { margin: 18px 0; padding: 12px; border-left: 3px solid #b9c5a6; background: #f1f4e7; }
+.law-worked .law-selected { border-left-color: #47755e; }
+.law-worked .law-route h3 { margin: 0 0 12px; }
+.law-worked .il-comparison, .il-explanation .law-products { margin: 12px 0; }
+.law-worked caption, .il-explanation .il-comparison caption { text-align: left; padding: 8px 0; font-weight: 700; }
+.law-worked .il-comparison td, .law-worked .il-comparison th { padding: 8px 6px; }
 .il-notes-intro { max-width: 80ch; }
 .il-reading-route { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 30px; }
 .il-reading-route button { border: 0; border-bottom: 1px solid #a9977d; background: transparent; padding: 7px; }
